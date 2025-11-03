@@ -2,6 +2,7 @@ import bannerImage from "../assets/about.jpg";
 import AnimateOnScroll from "../components/AnimateOnScroll";
 import ExitStrategySection from "../components/StrategySection";
 import Footer from "../components/Footer";
+import ProjectHighlight from "../components/ProjectHighlightSection";
 
 const AboutUsPage = () => {
   return (
@@ -82,6 +83,7 @@ const AboutUsPage = () => {
             </div>
         </div>
         <ExitStrategySection/>
+        <ProjectHighlight/>
         <Footer/>
     </>
   );
